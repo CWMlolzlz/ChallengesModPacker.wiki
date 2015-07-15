@@ -16,5 +16,11 @@ Download the tool [here](https://github.com/CWMlolzlz/ChallengesModPacker/releas
 6. Go to the Content Manager
 7. Find your mod name in the list of mods installed
 8. Click 'Share'
-9. Congratulations! You just shared your challenges
+Once your have successfully uploaded your mod the workshop page for it should open in the steam overlay
+9. On the right hand side of the page click 'Add/Remove Required Items'
+10. Select the 'Subscribed Items' tab
+11. Navigate to 'Challenges' and click it to add it. This indicates to players that they need the Challenges mod.
+12. Click 'Save and Continue'
+
+
 
