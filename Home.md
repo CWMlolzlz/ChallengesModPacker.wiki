@@ -21,6 +21,7 @@ Once your have successfully uploaded your mod the workshop page for it should op
 10. Select the 'Subscribed Items' tab
 11. Navigate to 'Challenges' and click it to add it. This indicates to players that they need the Challenges mod.
 12. Click 'Save and Continue'
+13. Well done! You have now uploaded your very own challenges to the Steam Workshop
 
 
 
